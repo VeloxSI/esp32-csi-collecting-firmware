@@ -1,0 +1,30 @@
+# PlatformIO build output
+.pio/
+.platformio/
+
+# ESP-IDF build output and generated configuration
+build/
+sdkconfig
+sdkconfig.old
+sdkconfig.*
+!sdkconfig.defaults
+managed_components/
+
+# Generated tooling files
+compile_commands.json
+.cache/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Compiled output
+*.elf
+*.bin
+*.map
